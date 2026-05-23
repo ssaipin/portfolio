@@ -1,4 +1,13 @@
 const projects = [
+   {
+        title: 'Music Player',
+        image: 'image/music-player.png',
+        alt: 'Music Player Project',
+        description: 'A web based music player application built with React, CSS, and JavaScript.',
+        skills: ['React', 'CSS', 'JavaScript', 'iTunes API', 'Spotify API', 'Pixel Art'],
+        demo: 'https://tape-player.netlify.app/',
+        code: 'https://github.com/ssaipin/music-player'
+    },
     {
         title: 'Ninja Fruit',
         image: 'image/ninja.jpg',
@@ -66,7 +75,7 @@ const projects = [
         title: 'Food Fortune Stick',
         image: 'image/stick.png',
         alt: 'Food Fortune Stick Project',
-        description: `A fun food fortune stick game built with HTML, CSS, and JavaScript.`,
+        description: `A fun food fortune stick game built with React, CSS, and JavaScript.`,
         skills: ['HTML', 'CSS', 'Javascript', 'React', 'Tailwind CSS'],
         demo: 'https://food-fortune-stick.netlify.app/',
         code: 'https://github.com/ssaipin/food-fortune-stick'
