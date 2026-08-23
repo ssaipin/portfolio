@@ -117,18 +117,12 @@ ul {
 ul li:hover {
     transform: scale(1.2);
 }
-.fa-facebook {
-    color: blue;
-    text-decoration: none;
-}
+
 .fa-github {
     color: black; 
     text-decoration: none;
 }
-.fa-instagram {
-    color: red;
-    text-decoration: none;
-}
+
 .fa-codepen {
     color: black;
     text-decoration: none;
