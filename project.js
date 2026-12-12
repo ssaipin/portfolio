@@ -1,5 +1,16 @@
 const projects = [
-   {
+    {
+        title: 'Legends of Naga Realm',
+        image: 'image/naga.jpg',
+        alt: 'AI cinematic storytelling',
+        description: 'AI-powered cinematic storytelling series inspired by Thai mythology.',
+        skills: ['Generative AI', 'ChatGPT', 'Grok', 'Kling AI', 'Prompt Engineering', 'CapCut'],
+        demo: 'https://www.tiktok.com/@naga.realm',
+        code: 'naga.html',
+        demoLabel: "↗ Watch Series",
+        codeLabel: "→ Case Study"
+    },
+    {
         title: 'Music Player',
         image: 'image/music-player.png',
         alt: 'Music Player Project',
@@ -118,8 +129,12 @@ projects.forEach(project => {
         </div>
 
         <div class="project-links">
-          <a href="${project.demo}" target="_blank">↗ Demo</a>
-          <a href="${project.code}" target="_blank">→ Code</a>
+          <a href="${project.demo}" target="_blank">
+            ${project.demoLabel || "↗ Demo"}
+          </a>
+          <a href="${project.code}" target="_blank">
+            ${project.codeLabel || "→ Code"}
+          </a>
         </div>
       </div>
     </div>
