@@ -1,15 +1,25 @@
 const projects = [
-    {
-        title: 'Legends of Naga Realm',
-        image: 'image/naga.jpg',
-        alt: 'AI cinematic storytelling',
-        description: 'AI-powered cinematic storytelling series inspired by Thai mythology.',
+   {
+      title: 'Legends of Naga Realm',
+      image: 'image/naga.jpg',
+      alt: 'AI cinematic storytelling',
+      description: 'AI-powered cinematic storytelling series inspired by Thai mythology.',
         skills: ['Generative AI', 'ChatGPT', 'Grok', 'Kling AI', 'Prompt Engineering', 'CapCut'],
         demo: 'https://www.tiktok.com/@naga.realm',
         code: 'naga.html',
         demoLabel: "↗ Watch Series",
         codeLabel: "→ Case Study"
     },
+    {
+        title: 'Resin Keychains',
+        image: 'image/resin.png',
+        alt: 'Resin Keychain Project',
+        description: 'E commerce site for custom resin keychains.',
+        skills: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'HTML', 'CSS'],
+        demo: 'https://resinshop.netlify.app/',
+        code: 'https://github.com/ssaipin/resin-shop'
+    },
+ 
     {
         title: 'Music Player',
         image: 'image/music-player.png',
