@@ -45,7 +45,6 @@ body::before {
 
 header {
     text-align: center;
-    margin-bottom: 80px;
     animation: fadeInDown 0.8s ease-out;
 }
 
@@ -53,7 +52,7 @@ h1 {
     font-size: clamp(3rem, 8vw, 6rem);
     font-weight: 800;
     letter-spacing: -0.03em;
-    background: linear-gradient(135deg, var(--accent-cyan), var(--accent-magenta), var(--accent-yellow));
+    background: linear-gradient(135deg, var(--accent-cyan), black);
     background-size: 200% 200%;
     -webkit-background-clip: text;
     background-clip: text;
@@ -86,7 +85,6 @@ h1 {
     position: relative;
     overflow: hidden;
     transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-    backdrop-filter: blur(10px);
     cursor: pointer;
     animation: fadeInUp 0.6s ease-out backwards;
 }

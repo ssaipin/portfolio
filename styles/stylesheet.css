@@ -46,7 +46,7 @@ h3 {
 }
 /* NavBar */
 .custom-navbar {
-    background-color: hotpink;
+    background-color: hotpink !important;
     padding: 1rem;
 }
 .custom-brand {

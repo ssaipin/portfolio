@@ -1,0 +1,14 @@
+html { background: #1d2150 url('../image/sakura.jpg') center / cover fixed; }
+body { background: transparent !important; }
+body::before { display: none !important; }
+.sakura-video { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -1; pointer-events: none; }
+
+/* see-through panels keep text readable */
+.flex-container{
+    background: rgba(255, 255, 255, 0.82);
+    border-radius: 1.5rem;
+    padding: 2rem;
+}
+body.dark-page > *:not(nav, footer, video, script), > *:not(nav) {
+    background-color: rgba(18, 20, 52, 0.72);
+}

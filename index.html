@@ -12,6 +12,16 @@
     <title>Desktop</title>
 </head>
 <body class="d-flex flex-column min-vh-100">
+    <video class="bg-video" autoplay muted loop playsinline poster="image/sakura.jpg" aria-hidden="true">
+        <source src="image/sakura.mp4" type="video/mp4">
+    </video>
+    <script>
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            const v = document.querySelector('.bg-video');
+            v.autoplay = false;
+            v.pause();
+        }
+    </script>
     <header>
         <div class="header-icons d-flex justify-content-between">
             <div class="left-header">

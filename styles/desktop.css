@@ -1,6 +1,6 @@
 body {
     margin: 0;
-    background-image: url('../image/desktop.jpg');
+    background-image: url('../image/sakura.jpg');
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center center;
@@ -137,4 +137,14 @@ ul li:hover {
 .tooltip.bs-tooltip-top .tooltip-arrow::before,
 .tooltip[data-popper-placement^="top"] .tooltip-arrow::before {
     border-top-color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.bg-video {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    pointer-events: none;
 }

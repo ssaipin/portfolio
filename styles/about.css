@@ -8,42 +8,7 @@
 .main-box {
     padding: 1rem; 
 }
-.photo-box {
-    padding: 1rem;
-    position: relative;
-    animation: fadeInDown 0.8s ease-out;
-}
-.photo-of-me {
-    display: block;
-    border-radius: 8%;
-}
-.overlay {
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    opacity: 0;
-    height: 100%;
-    width: 100%;
-    transition: 0.5s ease;
-    background-color: hotpink;
-    border-radius: 8%;
-}
-.photo-box:hover .overlay {
-    opacity: 1;
-}
-.text-photo-of-me {
-    color: white;
-    font-size: 21px;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    -webkit-transform: translate(-50%, -50%);
-    -ms-transform: translate(-50%, -50%);
-    transform: translate(-50%, -50%);
-    text-align: center;
-}
+
 .index-column img {    
         border: 1px solid #ddd;
         border-radius: 4px;
@@ -83,17 +48,6 @@
 .index-column:nth-child(5) {
     animation-delay: 0.3s;
 }
-@keyframes fadeInDown {
-    from {
-        opacity: 0;
-        transform: translateY(-30px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
 
 @keyframes fadeInUp {
     from {
@@ -121,7 +75,7 @@
         gap: 1rem;
     }
     .index-column img {
-        width: 270px;
+        width: 230px;
         height: 300px;
 
     }
@@ -139,4 +93,13 @@
         width: 100px;
         height: 130px;
     }
+}
+/* Character hero */
+.hero { display: grid; grid-template-columns: 1fr 1fr; align-items: end; min-height: 560px; padding: 0 6vw; }
+.hero .main-box { align-self: center; background: rgba(255, 255, 255, 0.82); border-radius: 1.5rem; padding: 2rem; }
+#girl { width: 100%; max-width: 560px; height: auto; justify-self: center; }
+.about-photo { justify-content: center; }
+@media (max-width: 768px) {
+    .hero { grid-template-columns: 1fr; padding: 1.5rem 1.5rem 0; gap: 1rem; }
+    #girl { order: -1; max-width: 420px; }
 }
